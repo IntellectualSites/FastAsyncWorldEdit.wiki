@@ -708,8 +708,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Desc**: Set the right click brush    
 #### `/none `
 **Desc**: Unbind a bound tool from your current item    
-#### `/secondary [brush-arguments]
-**Perm**: `worldedit.brush.secondary`    `
+#### `/secondary ` [brush-arguments]
+**Perm**: `worldedit.brush.secondary`     `
 **Desc**: Set the left click brush    
 #### `/savebrush [name]`
 **Perm**: `worldedit.brush.save`    
