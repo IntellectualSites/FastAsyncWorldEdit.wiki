@@ -5,7 +5,7 @@ A mask is a restriction on an edit for when blocks are placed e.g. only replace 
 
 ### Syntax
 #### Blocks
-Use the name or id of a block (e.g. `stone`). For more info see [this page on the block data syntax](http://wiki.sk89q.com/wiki/WorldEdit/Block_data_syntax)
+Use the name or id of a block (e.g. `stone`).
 #### Multiple masks
 Use `,`(OR) or `&`(AND) to separate multiple masks. e.g. `grass,$desert`
 #### Arguments
