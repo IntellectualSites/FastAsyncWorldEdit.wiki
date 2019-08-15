@@ -1,4 +1,4 @@
-# `Masks`
+# Masks
 A mask is a restriction on an edit for when blocks are placed e.g. only replace blocks below stone. Global masks apply to all edits, brush masks apply to just the current brush.
 
 ----
