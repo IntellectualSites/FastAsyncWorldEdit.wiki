@@ -20,7 +20,7 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
  - [`Region Commands`](#region-commands-edittop)  (Commands that operate on regions)
  - [`Selection Commands`](#selection-commands-edittop) (Change your selection points, mode or view info about your selection)
  - [`History Commands`](#history-commands-edittop) (Commands to undo, redo, and clear history)
- - [`Schematic Commands`](#schematic-commands-edittop (Commands that work with schematic files)
+ - [`Schematic Commands`](#schematic-commands-edittop) (Commands that work with schematic files)
  - [`Clipboard Commands`](#clipboard-commands-edittop) (Related commands to copy and pasting blocks)
  - [`Generation Commands`](#generation-commands-edittop) (Create structures and features)
  - [`Biome Commands`](#biome-commands-edittop) (Change, list and inspect biomes)
@@ -45,8 +45,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 | /plot replaceall | plots.replaceall | | Replace all blocks in the plot world |
 
 ---
-### **World Edit Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/WorldEditCommands.java)`|`[`top`](#overview)`]`
-> (Updating, informational, debug and help commands)    
+### **World Edit Commands**
+> Updating, informational, debug and help commands    
 
 ---
 
@@ -56,13 +56,11 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 #### `/we version `
 **Desc**: Get WorldEdit/FAWE version    
 #### `/we help [<command>]`
+**Perm**: `worldedit.help`     
 **Desc**: Displays help for FAWE commands    
 #### `/we reload `
 **Perm**: `worldedit.reload`    
 **Desc**: Reload configuration    
-#### `/we changelog `
-**Perm**: `worldedit.changelog`    
-**Desc**: View the FAWE changelog    
 #### `/we cui `
 **Desc**: Complete CUI handshake (internal usage)    
 #### `/we debugpaste `
@@ -70,13 +68,10 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Desc**: Upload debug information to hastebin.com    
 #### `/we tz [timezone]`
 **Desc**: Set your timezone for snapshots
-#### `we update` 
-**Desc**: Updates the plugin and restarts the server to apply the changes
 
 ---
 
-### **Utility Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/UtilityCommands.java)`|`[`top`](#overview)`]`
-> (Various utility commands: [More Info](http://wiki.sk89q.com/wiki/WorldEdit/Utilities))    
+### **Utility Commands**
 
 ---
 
@@ -92,6 +87,7 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Perm**: `worldedit.drain`    
 **Desc**: Drain a pool    
 #### `/transforms [page=1|search|transform]`
+**Perm**: `worldedit.transforms`    
 **Desc**: Transforms modify how a block is placed<br /> - Use [brackets] for arguments<br /> - Use , to OR multiple<br /> - Use & to AND multiple<br />More Info: https://git.io/v9KHO    
 #### `//removenear <block> [size]`
 **Perm**: `worldedit.removenear`    
@@ -103,12 +99,14 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Perm**: `worldedit.removeabove`    
 **Desc**: Remove blocks above your head.    
 #### `/masks [page=1|search|mask]`
+**Perm**: `worldedit.masks`    
 **Desc**: Masks determine if a block can be placed<br /> - Use [brackets] for arguments<br /> - Use , to OR multiple<br /> - Use & to AND multiple<br />e.g. >[stone,dirt],#light[0][5],$jungle<br />More Info: https://git.io/v9r4K    
 #### `//fillr <pattern> <radius> [depth]`
 **Perm**: `worldedit.fill.recursive`    
 **Desc**: Fill a hole recursively    
 #### `/patterns [page=1|search|pattern]`
-**Desc**: Patterns determine what blocks are placed<br /> - Use [brackets] for arguments<br /> - Use , to OR multiple<br />e.g. #surfacespread[10][#existing],andesite<br />More Info: https://git.io/vSPmA    
+**Perm**: `worldedit.patterns`    
+**Desc**: Patterns determine what blocks are placed<br /> - Use [brackets] for arguments<br /> - Use , to OR multiple<br />e.g. #surfacespread[10][#existing],andesite<br />[More Info](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Patterns)    
 #### `//replacenear <size> <from-id> <to-id> [-f]`
 **Perm**: `worldedit.replacenear`    
 **Desc**: Replace nearby blocks    
@@ -128,6 +126,7 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Perm**: `worldedit.butcher`    
 **Desc**: Kills nearby mobs, based on radius, if none is given uses default in configuration.<br />Flags:<br />  -p also kills pets.<br />  -n also kills NPCs.<br />  -g also kills Golems.<br />  -a also kills animals.<br />  -b also kills ambient mobs.<br />  -t also kills mobs with name tags.<br />  -f compounds all previous flags.<br />  -r also destroys armor stands.<br />  -l currently does nothing.    
 #### `//confirm `
+**Perm**: `fawe.confirm`   
 **Desc**: Confirm a command    
 #### `//green [radius] [-f]`
 **Perm**: `worldedit.green`    
@@ -138,16 +137,14 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 #### `//ex [radius]`
 **Perm**: `worldedit.extinguish`    
 **Desc**: Extinguish nearby fire    
-#### `//gui `
-**Desc**: Opens the GUI. Works only on Pocket Edition
 #### `/heightmapinterface`   
 **Perm**: `fawe.admin`  
 **Desct**: Generates the heightmap interface
 
 ---
 
-### **Region Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/RegionCommands.java)`|`[`top`](#overview)`]`
-> (Commands that operate on regions: [More Info](http://wiki.sk89q.com/wiki/WorldEdit/Region_operations))    
+### **Region Commands**
+> Commands that operate on regions
 
 ---
 
@@ -207,7 +204,7 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Desc**: Get the light at a position    
 #### `//smooth [iterations] [-n]`
 **Perm**: `worldedit.region.smoothsnow`    
-**Desc**: Smooths the elevation in the selection.<br />The -n flag makes it only consider naturally occuring blocks.<br />The -s flag makes it only consider snow.    
+**Desc**: Smooths the elevation in the selection.<br />The -n flag makes it only consider naturally occurring blocks.<br />The -s flag makes it only consider snow.    
 #### `//line <pattern> [thickness] [-h]`
 **Perm**: `worldedit.region.line`    
 **Desc**: Draws a line segment between cuboid selection corners.<br />Can only be used with cuboid selections.<br />Flags:<br />  -h generates only a shell    
@@ -225,7 +222,7 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Desc**: Make a forest within the region    
 #### `//deform <expression> [-r] [-o]`
 **Perm**: `worldedit.region.deform`    
-**Desc**: Deforms a selected region with an expression<br />The expression is executed for each block and is expected<br />to modify the variables x, y and z to point to a new block<br />to fetch. See also tinyurl.com/wesyntax.    
+**Desc**: Deforms a selected region with an expression<br />The expression is executed for each block and is expected<br />to modify the variables x, y and z to point to a new block<br />to fetch.   
 #### `//flora [density]`
 **Perm**: `worldedit.region.flora`    
 **Desc**: Make flora within the region    
@@ -235,15 +232,15 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **Selection Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/SelectionCommands.java)`|`[`top`](#overview)`]`
-> (Change your selection points, mode or view info about your selection: [More Info](http://wiki.sk89q.com/wiki/WorldEdit/Selection))    
+### **Selection Commands**
+> Change your selection points, mode or view info about your selection
 
 ---
 
 #### `//count <block> [-d]`
 **Perm**: `worldedit.analysis.count`    
 **Desc**: Counts the number of a certain type of block    
-#### `//size  [-c]`
+#### `//size [-c]`
 **Perm**: `worldedit.selection.size`    
 **Desc**: Get information about the selection    
 #### `//expand <amount> [reverse-amount] <direction>`
@@ -290,8 +287,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **History Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/HistoryCommands.java)`|`[`top`](#overview)`]`
-> (Commands to undo, redo, and clear history: [More Info](http://wiki.sk89q.com/wiki/WorldEdit/Features#History))    
+### **History Commands** 
+> Commands to undo, redo, and clear history    
 
 ---
 
@@ -310,8 +307,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **Schematic Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/SchematicCommands.java)`|`[`top`](#overview)`]`
-> (Commands that work with schematic files)    
+### **Schematic Commands**
+> Commands that work with schematic files    
 
 ---
 
@@ -351,8 +348,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **Clipboard Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/ClipboardCommands.java)`|`[`top`](#overview)`]`
-> (Related commands to copy and pasting blocks: [More Info](https://goo.gl/z2ScQR))    
+### **Clipboard Commands**
+> Related commands to copy and pasting blocks   
 
 ---
 
@@ -392,8 +389,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **Generation Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/GenerationCommands.java)`|`[`top`](#overview)`]`
-> (Create structures and features: [More Info](https://goo.gl/KuLFRW))    
+### **Generation Commands**
+> Create structures and features  
 
 ---
 
@@ -442,8 +439,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **Biome Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/BiomeCommands.java)`|`[`top`](#overview)`]`
-> (Change, list and inspect biomes)    
+### **Biome Commands**
+> Change, list and inspect biomes    
 
 ---
 
@@ -459,8 +456,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **Anvil Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/boydti/fawe/command/AnvilCommands.java)`|`[`top`](#overview)`]`
-> (Manipulate billions of blocks: [More Info](https://github.com/boy0001/FastAsyncWorldedit/wiki/Anvil-API))    
+### **Anvil Commands !! Not supported yet!!** 
+> Manipulate billions of blocks  
 
 ---
 
@@ -530,8 +527,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **Super Pickaxe Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/SuperPickaxeCommands.java)`|`[`top`](#overview)`]`
-> (Super-pickaxe commands: [More Info](https://goo.gl/aBtGHo))    
+### **Super Pickaxe Commands**
+> Super-pickaxe commands   
 
 ---
 
@@ -547,8 +544,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **Navigation Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/NavigationCommands.java)`|`[`top`](#overview)`]`
-> (Commands for moving the player around: [More Info](https://goo.gl/uQTUiT))    
+### **Navigation Commands**
+> Commands for moving the player around    
 
 ---
 
@@ -576,8 +573,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **Snapshot Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/SnapshotCommands.java)`|`[`top`](#overview)`]`
-> (List, load and view information related to snapshots)    
+### **Snapshot Commands** 
+> List, load and view information related to snapshots)   
 
 ---
 
@@ -599,19 +596,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **Snapshot Util Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/SnapshotUtilCommands.java)`|`[`top`](#overview)`]`
-> ([More Info](https://worldedit.readthedocs.io/en/latest/usage/snapshots/))    
-
----
-
-#### `/restore [snapshot]`
-**Perm**: `worldedit.snapshots.restore`    
-**Desc**: Restore the selection from a snapshot    
-
----
-
-### **Scripting Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/ScriptingCommands.java)`|`[`top`](#overview)`]`
-> (Run craftscripts: [More Info](https://goo.gl/dHDxLG))    
+### **Scripting Commands**
+> Run craftscripts  
 
 ---
 
@@ -624,8 +610,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **Chunk Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/ChunkCommands.java)`|`[`top`](#overview)`]`
-> ([legacy] Inspect chunks: [More Info](http://wiki.sk89q.com/wiki/WorldEdit/Chunk_tools))    
+### **Chunk Commands**
+> Inspect chunks
 
 ---
 
@@ -641,8 +627,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **Options Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/OptionsCommands.java)`|`[`top`](#overview)`]`
-> (Player toggles, settings and item info)    
+### **Options Commands**
+> Player toggles, settings and item info   
 
 ---
 
@@ -658,17 +644,19 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 #### `//toggleplace `
 **Desc**: Switch between your position and pos1 for placement    
 #### `//searchitem <query> [-b] [-i]`
+**Perm**: `worldedit.searchitem`    
 **Desc**: Searches for an item.<br />Flags:<br />  -b only search for blocks<br />  -i only search for items    
 #### `//gmask [mask]`
 **Perm**: `worldedit.global-mask`    
 **Desc**: The global destination mask applies to all edits you do and masks based on the destination blocks (i.e. the blocks in the world).    
 #### `//tips `
+**Perm**: `fawe.tips`    
 **Desc**: Toggle FAWE tips    
 
 ---
 
-### **Brush Options Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/BrushOptionsCommands.java)`|`[`top`](#overview)`]`
-> (Tool commands)    
+### **Brush Options Commands**
+> Tool commands    
 
 ---
 
@@ -703,30 +691,36 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Perm**: `worldedit.brush.options.mask`    
 **Desc**: Set the brush source mask    
 #### `/visualize [mode=0]`
+**Perm**: `worldedit.brush.visualize`    
 **Desc**: Toggle between different visualization modes<br />0 = No visualization<br />1 = Single block at target position<br />2 = Glass showing what blocks will be changed    
 #### `// [on|off]`
 **Perm**: `worldedit.superpickaxe`    
 **Desc**: Toggle the super pickaxe function    
 #### `/targetmask [mask]`
+**Perm**: `worldedit.brush.targetmask`    
 **Desc**: Set the targeting mask    
 #### `/targetoffset [mask]`
+**Perm**: `worldedit.brush.targetoffset`    
 **Desc**: Set the targeting mask    
 #### `/primary [brush-arguments]`
+**Perm**: `worldedit.brush.primary`    
 **Desc**: Set the right click brush    
 #### `/none `
 **Desc**: Unbind a bound tool from your current item    
-#### `/secondary [brush-arguments]`
+#### `/secondary [brush-arguments]
+**Perm**: `worldedit.brush.secondary`    `
 **Desc**: Set the left click brush    
 #### `/savebrush [name]`
 **Perm**: `worldedit.brush.save`    
 **Desc**: Save your current brush<br />use the -g flag to save globally    
 #### `/scroll [none|clipboard|mask|pattern|range|size|visual|target]`
+**Perm**: `worldedit.brush.scroll`    
 **Desc**: Toggle between different target modes    
 
 ---
 
-### **Tool Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/ToolCommands.java)`|`[`top`](#overview)`]`
-> (Bind functions to held items: [More Info](https://goo.gl/xPnPxj))    
+### **Tool Commands**
+> Bind functions to held items    
 
 ---
 
@@ -760,8 +754,8 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **Brush Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/BrushCommands.java)`|`[`top`](#overview)`]`
-> (Commands to build and draw from far away. [More Info](https://git.io/vSPYf))    
+### **Brush Commands**
+> Commands to build and draw from far away 
 
 ---
 
@@ -794,7 +788,7 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Desc**: Use a height map to paint any surface.<br />The -w flag will only apply at maximum saturation<br />The -r flag will apply random rotation    
 #### `/brush recursive <pattern-to> [radius=5]`
 **Perm**: `worldedit.brush.recursive`    
-**Desc**: Set all connected blocks<br />The -d flag Will apply in depth first order<br />Note: Set a mask to recurse along specific blocks    
+**Desc**: Set all connected blocks<br />The -d flag Will apply in depth first order<br />Note: Set a mask to recurs along specific blocks    
 #### `/brush spline <pattern>`
 **Perm**: `worldedit.brush.spline`    
 **Desc**: Click to select some objects,click the same block twice to connect the objects.<br />Insufficient brush radius, or clicking the the wrong spot will result in undesired shapes. The shapes must be simple lines or loops.<br />Pic1: http://i.imgur.com/CeRYAoV.jpg -> http://i.imgur.com/jtM0jA4.png<br />Pic2: http://i.imgur.com/bUeyc72.png -> http://i.imgur.com/tg6MkcF.pngTutorial: https://www.planetminecraft.com/blog/fawe-tutorial/    
@@ -861,14 +855,15 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-### **/Masks** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/MaskCommands.java)`|`[`top`](#overview)`]`
-> (Help for the various masks. [More Info](https://git.io/v9r4K))    
+### **/Masks**
+> Help for the various masks  
+ 
 Masks determine if a block can be placed
  - Use [brackets] for arguments
  - Use , to OR multiple
  - Use & to AND multiple
 e.g. >[stone,dirt],#light[0][5],$jungle
-More Info: https://git.io/v9r4K    
+More Info: https://git.io/fjd4d    
 
 ---
 
@@ -943,13 +938,14 @@ More Info: https://git.io/v9r4K
 
 ---
 
-### **/Patterns** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/PatternCommands.java)`|`[`top`](#overview)`]`
-> (Help for the various patterns. [More Info](https://git.io/vSPmA))    
+### **/Patterns**
+> Help for the various patterns
+    
 Patterns determine what blocks are placed
  - Use [brackets] for arguments
  - Use , to OR multiple
 e.g. #surfacespread[10][#existing],andesite
-More Info: https://git.io/vSPmA    
+More Info: https://git.io/fjd4F    
 
 ---
 
@@ -1018,13 +1014,14 @@ More Info: https://git.io/vSPmA
 
 ---
 
-### **/Transforms** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/TransformCommands.java)`|`[`top`](#overview)`]`
-> (Help for the various transforms. [More Info](https://git.io/v9KHO))    
+### **/Transforms**
+> Help for the various transforms   
+
 Transforms modify how a block is placed
  - Use [brackets] for arguments
  - Use , to OR multiple
  - Use & to AND multiple
-More Info: https://git.io/v9KHO    
+More Info: https://git.io/fjd4b    
 
 ---
 
@@ -1045,8 +1042,8 @@ More Info: https://git.io/v9KHO
 
 ---
 
-### **Create From Image** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/boydti/fawe/command/CFICommands.java)`|`[`top`](#overview)`]`
-> (Create a world from images: [More Info](https://git.io/v5iDy))    
+### **Create From Image**
+> Create a world from images    
 
 ---
 
