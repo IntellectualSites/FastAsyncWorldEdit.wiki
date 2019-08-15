@@ -8,7 +8,7 @@
 ### - [**`> Builds <`**](https://ci.athion.net/job/FastAsyncWorldEdit-Breaking/)
 ### - [**`> Commands <`**](/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Commands)
 ### - [**`> Permissions <`**](/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Permissions)
-### - [**`> Report Issue/Feature <`**](/IntellectualSites/FastAsyncWorldEdit-1.13/issues/new)
+### - [**`> Report Issue/Feature <`**](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/issues)
 
 ## Supported platforms
  - Spigot
@@ -29,6 +29,7 @@
 
 ## Logging and Rollback
 > Enable `use-disk` and `use-database` in the `config.yml` to use the in built FAWE logging/rollback. Alternatively, the following third party plugins are supported with [BlocksHub](https://www.spigotmc.org/resources/blockshub.331/) installed.
+
 Using Fawe's build in logger is recommended!
 
  - CoreProtect
