@@ -11,32 +11,25 @@
 ### - [**`> Report Issue/Feature <`**](/IntellectualSites/FastAsyncWorldEdit-1.13/issues/new)
 
 ## Supported platforms
-
- - CraftBukkit
  - Spigot
- - Paper
- - Forge
- - Sponge
-### Legacy, currently unsupported
- - Nukkit
- - Thermos
-
+ - PaperMC
+ - (CraftBukkit)
 ## Region restrictions:
 > The following plugins are supported:
 
+ - PlotSquared
  - WorldGuard
  - Towny
  - GriefPrevention
  - PreciousStones
  - Factions (mcore, uuid, one)
  - Residence
- - Regios
- - PlotSquared
 
 > Disable in the config, or bypass with `/wea` or `fawe.bypass`
 
 ## Logging and Rollback
 > Enable `use-disk` and `use-database` in the `config.yml` to use the in built FAWE logging/rollback. Alternatively, the following third party plugins are supported with [BlocksHub](https://www.spigotmc.org/resources/blockshub.331/) installed.
+Using Fawe's build in logger is recommended!
 
  - CoreProtect
  - LogBlock
