@@ -1,8 +1,6 @@
 # Transforms
 A transformation can be applied to a brush or globally to modify where and how blocks are changed.
 
-See also: http://wiki.sk89q.com/wiki/WorldEdit/Region_operations#Deforming_regions
-
 ----
 
 ### Syntax
@@ -23,4 +21,4 @@ Desc: Set the global mask
 Perm: `worldedit.brush.options.transform`    
 Desc: Set the brush mask (separate multiple masks by spaces ` ` or colons `:`)
 
-### [`>> See here for a list of transforms...`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands#transforms-edittop)
+### [`>> See here for a list of transforms...`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Main-Commands-and-Permissions#transforms)
