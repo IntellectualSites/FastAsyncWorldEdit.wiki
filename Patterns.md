@@ -5,7 +5,7 @@ Patterns are used in various commands when changing blocks. e.g. `//set <pattern
 
 ### Syntax
 #### Blocks
-Use the name or id of a block (e.g. `stone`). For more info see [this page on the block data syntax](http://wiki.sk89q.com/wiki/WorldEdit/Block_data_syntax)
+Use the name or id of a block (e.g. `stone`).
 #### Inventory
 You can use `hand`, or e.g. `slot5` to use blocks from your inventory. 
 #### Multiple patterns
@@ -13,4 +13,4 @@ Use a comma (`,`) to randomly use a block from multiple patterns. For specific r
 #### Arguments
 Pattern arguments should be inside square brackets e.g. `#simplex[10][stone,wood]`
 
-### [`>> See here for a list of patterns...`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands#patterns-edittop)
+### [`>> See here for a list of patterns...`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Main-Commands-and-Permissions#patterns)
