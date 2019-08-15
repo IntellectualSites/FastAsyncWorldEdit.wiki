@@ -82,6 +82,7 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Perm**: `worldedit.fill`    
 **Desc**: Fill a hole    
 #### `//help [<command>]`
+**Perm**: `worldedit.help`    
 **Desc**: Displays help for WorldEdit commands    
 #### `//drain <radius>`
 **Perm**: `worldedit.drain`    
