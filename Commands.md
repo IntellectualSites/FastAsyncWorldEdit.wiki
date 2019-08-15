@@ -9,9 +9,9 @@ To view this information ingame use `//help [category|command]`
  - `<arg=value>` - Default or suggested value     
  - `-a` - A command flag e.g. `//<command> -a [flag-value]`
 ## See also
- - [Masks](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit---FAWE-mask-list)
- - [Patterns](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit-and-FAWE-patterns)
- - [Transforms](https://github.com/boy0001/FastAsyncWorldedit/wiki/Transforms)
+ - [Masks](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Masks)
+ - [Patterns](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Patterns)
+ - [Transforms](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Transforms)
 
 ## Content
 Click on a category to go to the list of commands, or `More Info` for detailed descriptions 
