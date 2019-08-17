@@ -304,7 +304,10 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Desc**: Undoes the last action    
 #### `//redo [times] [player]`
 **Perm**: `worldedit.history.redo`    
-**Desc**: Redoes the last action (from history)    
+**Desc**: Redoes the last action (from history) 
+#### `//inspect`
+**Perm**: `worldedit.tool.inspect`    
+**Desc**: Scan blocks for changes     
 #### `//frb <user=Empire92> <radius=5> <time=3d4h>`
 **Perm**: `worldedit.history.rollback`    
 **Desc**: Undo a specific edit.  - The time uses s, m, h, d, y.<br /> - Import from disk: /frb #import    
