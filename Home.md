@@ -4,7 +4,7 @@
 ### - [**`> Installation <`**](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Installation)
 ### - [**`> Spigot <`**](https://www.spigotmc.org/threads/fast-async-worldedit.100104/)
 ### - **`> Chat`**[`Discord`](https://discord.gg/ngZCzbU)
-### - [**`> Source`**](/IntellectualSites/FastAsyncWorldEdit-1.13)` | `[**`API <`**](https://ci.athion.net/job/FastAsyncWorldEdit-Breaking/javadoc/overview-tree.html)
+### - [**`> Source`**](/IntellectualSites/FastAsyncWorldEdit-1.13)` | `[**`JavaDocs<`**](https://ci.athion.net/job/FastAsyncWorldEdit-Breaking/javadoc/overview-tree.html)
 ### - [**`> Builds <`**](https://ci.athion.net/job/FastAsyncWorldEdit-Breaking/)
 ### - [**`> Commands <`**](/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Commands)
 ### - [**`> Permissions <`**](/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Permissions)
