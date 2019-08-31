@@ -1,0 +1,3 @@
+[![Spigot Downloads](https://img.shields.io/badge/dynamic/json.svg?url=https://api.spiget.org/v2/resources/13932&label=downloads&query=$.downloads&colorB=ee8a18&style=flat-square&maxAge=3600)](https://www.spigotmc.org/resources/fast-async-worldedit-voxelsniper.13932/)
+[![Latest Build](https://img.shields.io/badge/dynamic/json.svg?url=https://ci.athion.net/job/FastAsyncWorldEdit-Breaking/lastSuccessfulBuild/api/json&label=build&query=$.id&colorB=green&prefix=b&style=flat-square&maxAge=3600)](https://ci.athion.net/job/FastAsyncWorldEdit-Breaking/)
+[![Discord](https://img.shields.io/discord/268444645527126017.svg?style=flat-square&maxAge=3600&colorB=7289DA)](https://discord.gg/KxkjDVg)
