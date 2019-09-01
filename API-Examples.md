@@ -1,4 +1,3 @@
-# This page is WIP
 ### Need help?
 If you need help coding anything, feel free to hop on [discord](https://discord.gg/ngZCzbU).
 
