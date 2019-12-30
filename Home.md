@@ -4,7 +4,7 @@
 ### - [**`> Installation <`**](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Installation)
 ### - [**`> Spigot <`**](https://www.spigotmc.org/threads/fast-async-worldedit.100104/)
 ### - **`> Chat`**[`Discord`](https://discord.gg/ngZCzbU)
-### - [**`> Source`**](/IntellectualSites/FastAsyncWorldEdit-1.13)`
+### - [**`> Source`**](/IntellectualSites/FastAsyncWorldEdit-1.13)
 ### - [**`> Builds <`**](https://ci.athion.net/view/%20%20FastAsyncWorldEdit%20+%20FAVS/)
 ### - [**`> Commands <`**](/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Commands)
 ### - [**`> Permissions <`**](/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Permissions)
