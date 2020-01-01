@@ -9,7 +9,7 @@ Note: Don't expect examples here, FAWE for 1.13+ is still WiP so the API changes
 <!-- FAWE repository -->
 <repository>
     <id>fawe-repo</id>
-    <url>https://ci.athion.net/job/FastAsyncWorldEdit-Breaking/ws/mvn</url>
+    <url>https://ci.athion.net/job/FastAsyncWorldEdit-1.15/ws/mvn</url>
 </repository>
 
 <!-- FAWE API -->
@@ -24,7 +24,7 @@ Note: Don't expect examples here, FAWE for 1.13+ is still WiP so the API changes
 ```gradle
 // FAWE repository
 repositories {
-    maven { url "https://ci.athion.net/job/FastAsyncWorldEdit-Breaking/ws/mvn" }
+    maven { url "https://ci.athion.net/job/FastAsyncWorldEdit-1.15/ws/mvn" }
 }
 
 // FAWE API
