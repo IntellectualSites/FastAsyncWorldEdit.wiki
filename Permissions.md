@@ -8,7 +8,7 @@
 
 ### User permissions:
  - `fawe.limit.<limitgroup>` (Grants the user the specific group of limits.)
- - [`fawe.permpack.basic`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/blob/master/worldedit-bukkit/src/main/resources/plugin.yml#L28) (A bunch of worldedit perms which are okay to use on a creative server)
+ - [`fawe.permpack.basic`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/blob/1.15/worldedit-bukkit/src/main/resources/plugin.yml#L28) (A bunch of worldedit perms which are okay to use on a creative server)
  - `worldedit.navigation.jumpto.tool` (Access to the jumpto wand)
  - `worldedit.navigation.thru.tool` (Access to the thru wand)
 
