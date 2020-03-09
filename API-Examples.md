@@ -1,5 +1,5 @@
 ### Need help?
-If you need help coding anything, feel free to hop on [discord](https://discord.gg/ngZCzbU).
+If you need help coding anything, feel free to hop on [discord](https://discord.gg/KxkjDVg).
 
 Note: Don't expect examples here, FAWE for 1.13+ is still WiP so the API changes very often. Once we released a version, you can check back and might find examples.
 
