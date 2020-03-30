@@ -76,11 +76,11 @@ The default configuration file is shown below.
 
 ```YML
 # These first 6 aren't configurable
-issues: "https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/issues"
-wiki: "https://github.com/boy0001/FastAsyncWorldedit/wiki/"
+issues: "https://github.com/IntellectualSites/FastAsyncWorldEdit/issues"
+wiki: "https://github.com/IntellectualSites/FastAsyncWorldedit/wiki/"
 date: "22 Aug 2019 22:00:00 GMT"
 build: "https://ci.athion.net/job/FastAsyncWorldEdit-Breaking/176"
-commit: "https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/commit/56ddc40"
+commit: "https://github.com/IntellectualSites/FastAsyncWorldEdit/commit/56ddc40"
 platform: "bukkit"
 # Set true to enable WorldEdit restrictions per region (e.g. PlotSquared or WorldGuard).
 # To be allowed to WorldEdit in a region, users need the appropriate
