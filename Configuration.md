@@ -82,11 +82,6 @@ date: "22 Aug 2019 22:00:00 GMT"
 build: "https://ci.athion.net/job/FastAsyncWorldEdit-Breaking/176"
 commit: "https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/commit/56ddc40"
 platform: "bukkit"
-# Options: cn, de, es, fr, it, nl, ru, tr
-# Create a PR to contribute a translation: https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/tree/master/worldedit-core/src/main/resources
-language: ''
-# Send anonymous usage statistics
-metrics: true
 # Set true to enable WorldEdit restrictions per region (e.g. PlotSquared or WorldGuard).
 # To be allowed to WorldEdit in a region, users need the appropriate
 # fawe.<plugin>  permission. See the Permissions page for supported region plugins.
@@ -149,11 +144,7 @@ web:
   #  - All schematics are anonymous and private
   #  - Downloads can be deleted by the user
   #  - Supports clipboard uploads, downloads and saves
-  url: "https://empcraft.com/fawe/"
-  # The web interface for assets
-  #  - All schematics are organized and public
-  #  - Assets can be searched, selected and downloaded
-  assets: "https://empcraft.com/assetpack/"
+  url: "https://athion.net/fawe/"
 
 extent:
   # Don't bug console when these plugins slow down WorldEdit operations
