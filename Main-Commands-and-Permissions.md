@@ -23,7 +23,7 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
  - [`Schematic Commands`](#schematic-commands) (Commands that work with schematic files)
  - [`Clipboard Commands`](#clipboard-commands) (Related commands to copy and pasting blocks)
  - [`Generation Commands`](#generation-commands) (Create structures and features)
- - [`Biome Commands`](#biome-commands) (Change, list and inspect biomes)
+ - [Biome Commands](https://worldedit.readthedocs.io/en/latest/commands/#biome-commands)
  - [`Anvil Commands`](#anvil-commands) (Manipulate billions of blocks)
  - [`Super Pickaxe Commands`](#super-pickaxe-commands) (Super-pickaxe commands)
  - [`Navigation Commands`](#navigation-commands) (Commands for moving the player around)
