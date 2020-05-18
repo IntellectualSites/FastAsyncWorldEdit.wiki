@@ -1,14 +1,16 @@
 # `FastAsyncWorldEdit`
 > FAWE is a replacement for WorldEdit that drastically improves its performance and adds a lot of new functionality by replacing most of the core classes.   
 
-### - [**`> Installation <`**](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Installation)
-### - [**`> Spigot <`**](https://www.spigotmc.org/threads/fast-async-worldedit.100104/)
-### - **`> Chat`**[`Discord`](https://discord.gg/KxkjDVg)
-### - [**`> Source`**](/IntellectualSites/FastAsyncWorldEdit-1.13)
-### - [**`> Builds <`**](https://ci.athion.net/view/%20%20FastAsyncWorldEdit%20+%20FAVS/)
-### - [**`> Commands <`**](/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Commands)
-### - [**`> Permissions <`**](/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Permissions)
-### - [**`> Report Issue/Feature <`**](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/issues)
+### > **`MC Plugin-Site:`**[`Spigot`](https://www.spigotmc.org/resources/fast-async-worldedit-voxelsniper.13932)
+### > **`Source-Code:`**[`GitHub`](/IntellectualSites/FastAsyncWorldEdit-1.13)
+### > **`(Dev-)Builds:`**[`ci.athion.net`](https://ci.athion.net/view/%20%20FastAsyncWorldEdit%20+%20FAVS/)
+
+### > **`Installation:`**[`Wiki`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Installation)
+### > **`Commands:`**[`Wiki`](/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Commands)
+### > **`Permissions:`**[`Wiki`](/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Permissions)
+
+### > **`Chat:`**[`Discord`](https://discord.gg/KxkjDVg)
+### > **`Report Issue/Feature:`**[`GitHub`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/issues)
 
 ## Supported platforms
  - Spigot
