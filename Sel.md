@@ -1,4 +1,4 @@
-> **Info:** The full command table you find [here](/en/FastAsyncWorldEdit/Commands-new).
+> **Info:** The full command table you find [here](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Main-Commands-and-Permissions).
 
 # Sel
 
