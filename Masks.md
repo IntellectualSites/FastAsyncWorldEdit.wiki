@@ -1,3 +1,5 @@
+> **Note:** This page is currently being revised.
+
 # Masks
 
 **This documentation may not be up to date for the latest version of FAWE. To learn about basic masks that WorldEdit offers please click [here.](https://worldedit.readthedocs.io/en/latest/usage/general/masks/)**
@@ -30,4 +32,75 @@ Desc: Set the brush destination mask
 Perm: `worldedit.brush.options.mask`    
 Desc: Set the brush source mask
 
-### [`>> See here for the full list of masks...`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Main-Commands-and-Permissions#masks)
+---
+
+## mask list
+
+#### `#offset <dx> <dy> <dz> <mask>`
+**Desc**: Offset a mask    
+#### `% <chance>`
+**Desc**: percentage chance    
+#### `#id `
+**Desc**: Restrict to initial id    
+#### `#existing `
+**Desc**: If there is a non air block    
+#### `#data `
+**Desc**: Restrict to initial data    
+#### `{ <min> <max>`
+**Desc**: Restricts blocks to within a specific radius range of the initial block    
+#### `#surface `
+**Desc**: Restrict to surfaces (any solid block touching air)    
+#### `= <expression>`
+**Desc**: expression mask    
+#### `! <mask>`
+**Desc**: Negate another mask    
+#### `$ <biome>`
+**Desc**: in a specific biome. For a list of biomes use //biomelist    
+#### `#region `
+**Desc**: inside the provided selection    
+#### `~ <mask> [min=1] [max=8]`
+**Desc**: Adjacent to a specific number of other blocks    
+#### `/ <min> <max>`
+**Desc**: Restrict to specific terrain angle<br />The -o flag will only overlayExample: /[0d][45d]<br />Explanation: Allows any block where the adjacent block is between 0 and 45 degrees.<br />Example: /[3][20]<br />Explanation: Allows any block where the adjacent block is between 3 and 20 blocks below    
+#### `#dregion `
+**Desc**: inside the player's selection    
+#### `#xaxis `
+**Desc**: Restrict to initial x axis    
+#### `#skylight <min> <max>`
+**Desc**: Restrict to specific sky light levels    
+#### `#blocklight <min> <max>`
+**Desc**: Restrict to specific block light levels    
+#### `#opacity <min> <max>`
+**Desc**: Restrict to specific opacity levels    
+#### `#haslight `
+**Desc**: Restricts to blocks with light (sky or emitted)    
+#### `#brightness <min> <max>`
+**Desc**: Restrict to specific block brightness    
+#### `#liquid `
+**Desc**: If there is a solid block    
+#### `true `
+**Desc**: Always true    
+#### `#nolight `
+**Desc**: Restrict to blocks without light (sky or emitted)    
+#### `false `
+**Desc**: Always false    
+#### `#iddata `
+**Desc**: Restrict to initial block id and data    
+#### `> <mask>`
+**Desc**: above a specific block    
+#### `| <mask> <min> <max>`
+**Desc**: sides with a specific number of other blocks    
+#### `#wall `
+**Desc**: Restrict to walls (any block n,e,s,w of air)    
+#### `#zaxis `
+**Desc**: Restrict to initial z axis    
+#### `#yaxis `
+**Desc**: Restrict to initial y axis    
+#### `< <mask>`
+**Desc**: below a specific block    
+#### `#simplex <scale=10> <min=0> <max=100>`
+**Desc**: Use simplex noise as the mask    
+#### `#light <min> <max>`
+**Desc**: Restrict to specific light levels    
+#### `#solid `
+**Desc**: If there is a solid block    
