@@ -1,26 +1,26 @@
 # `FastAsyncWorldEdit`
 > FAWE is a replacement for WorldEdit that drastically improves its performance and adds a lot of new functionality by replacing most of the core classes.   
 
-### > **`MC Plugin-Site:`**[`Spigot`](https://www.spigotmc.org/resources/fast-async-worldedit-voxelsniper.13932)
-### > **`Source-Code:`**[`GitHub`](/IntellectualSites/FastAsyncWorldEdit-1.13)
-### > **`(Dev-)Builds:`**[`ci.athion.net`](https://ci.athion.net/view/%20%20FastAsyncWorldEdit%20+%20FAVS/)
+### > **`Spigot:`**[`Spigot`](https://www.spigotmc.org/resources/13932)
+### > **`Source-Code:`**[`GitHub`](/IntellectualSites/FastAsyncWorldEdit)
+### > **`(Dev-)Builds:`**[`Jenkins`](https://ci.athion.net/job/FastAsyncWorldEdit-1.16/)
 
-### > **`Installation:`**[`Wiki`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Installation)
-### > **`Commands:`**[`Wiki`](/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Commands)
-### > **`Permissions:`**[`Wiki`](/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Permissions)
+### > **`Installation:`**[`Wiki`](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Installation)
+### > **`Commands:`**[`Wiki`](/IntellectualSites/FastAsyncWorldEdit/wiki/Commands)
+### > **`Permissions:`**[`Wiki`](/IntellectualSites/FastAsyncWorldEdit/wiki/Permissions)
 
-### > **`Chat:`**[`Discord`](https://discord.gg/KxkjDVg)
-### > **`Report Issue/Feature:`**[`GitHub`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/issues)
+### > **`Chat:`**[`Discord`](https://discord.gg/intellectualsites)
+### > **`Report Issue/Feature:`**[`GitHub`](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues)
 
 ## Supported platforms
  - Spigot
- - PaperMC
- - (CraftBukkit)
+ - Paper
 ## Region restrictions:
 > The following plugins are supported:
 
  - PlotSquared
  - WorldGuard
+Deprecated and/or already removed:
  - Towny
  - GriefPrevention
  - PreciousStones
@@ -30,14 +30,9 @@
 > Disable in the config, or bypass with `/wea` or `fawe.bypass`
 
 ## Logging and Rollback
-> Enable `use-disk` and `use-database` in the `config.yml` to use the in built FAWE logging/rollback. Alternatively, the following third party plugins are supported with [BlocksHub](https://www.spigotmc.org/resources/blockshub.331/) installed.
+> Enable `use-disk` and `use-database` in the `config.yml` to use the in built FAWE logging/rollback.
 
 Using Fawe's build in logger is recommended!
-
- - CoreProtect
- - LogBlock
- - Prism
- - HawkEye
 
 > It is safe to give normal players access to FAWE rollback. To bypass logging use `//fast`
 
