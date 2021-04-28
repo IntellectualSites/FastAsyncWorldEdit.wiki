@@ -1,4 +1,4 @@
-> **Note:** This page is [currently being revised](https://wiki.intellectualsites.com/en/FastAsyncWorldEdit/Commands-new).
+> **Info:** The full command table you find [here](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Main-Commands-and-Permissions).
 
 ## Overview
 This page is generated from the source. Click one of the edit buttons below to modify a command class. You will need to find the parts which correspond to the documentation. Command documentation will be consistent with what is available ingame
