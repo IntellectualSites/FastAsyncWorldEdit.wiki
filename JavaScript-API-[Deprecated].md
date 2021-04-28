@@ -1,5 +1,7 @@
+# Note: Within the deprecation of Nashorn in Java 11 and the removal in 15, the JavaScript API is deprecated and scheduled for removal with replacement by a more modern and future proof alternative.
+
 ## Requirements
- - FAWE for 1.13
+ - FAWE for 1.16 or newer
  - Java 9 (Or nashorn with es6 support)
 
 ## Introduction
