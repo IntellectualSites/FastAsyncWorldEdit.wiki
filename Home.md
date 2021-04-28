@@ -1,9 +1,3 @@
-# MOVE TO THE NEW WIKI: https://wiki.intellectualsites.com/
-<hr>
-
-
-
-
 # `FastAsyncWorldEdit`
 > FAWE is a replacement for WorldEdit that drastically improves its performance and adds a lot of new functionality by replacing most of the core classes.   
 
