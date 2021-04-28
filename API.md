@@ -2,6 +2,8 @@
 
 JavaDocs are available via: https://ci.athion.net/job/FastAsyncWorldEdit-1.16/javadoc
 
+The WorldEdit documentation widely applies to FAWE too, you can find it here: https://worldedit.enginehub.org/en/latest/api/index.html
+
 # Gradle - FAWE Bukkit
 ```kotlin
 repositories {
