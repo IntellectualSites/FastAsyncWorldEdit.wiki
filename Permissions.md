@@ -1,5 +1,4 @@
 > **Info:** For command related permissions: [see here](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Main-Commands-and-Permissions)
-{.is-info}
 
 # Admin permissions:
  - `fawe.admin` (allow bypassing through `/wea` command)
