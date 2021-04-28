@@ -1,4 +1,6 @@
-# Transforms
+> **Note:** This page is currently being revised.
+
+# Transformations
 A transformation can be applied to a brush or globally to modify where and how blocks are changed.
 
 ----
@@ -21,4 +23,19 @@ Desc: Set the global mask
 Perm: `worldedit.brush.options.transform`    
 Desc: Set the brush mask (separate multiple masks by spaces ` ` or colons `:`)
 
-### [`>> See here for a list of transforms...`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Main-Commands-and-Permissions#transforms)
+# Transform List
+
+#### `#offset <dx> <dy> <dz> [transform]`
+**Desc**: Offset transform    
+#### `#rotate <rotateX> <rotateY> <rotateZ> [transform]`
+**Desc**: All changes will be rotate around the initial position    
+#### `#scale <dx> <dy> <dz> [transform]`
+**Desc**: All changes will be scaled    
+#### `#pattern <pattern> [transform]`
+**Desc**: Always use a specific pattern    
+#### `#linear3d <transform>`
+**Desc**: Use the x,y,z coordinate to pick a transform from the list    
+#### `#linear <transform>`
+**Desc**: Sequentially pick from a list of transform    
+#### `#spread <dx> <dy> <dz> [transform]`
+**Desc**: Random offset transform    
