@@ -2,7 +2,7 @@ FAWE works well out of the box, but configuration settings in the Limits and Que
 
 If you make setting changes and encounter problems with edit operations, return to the default setting values before additional fine–tuning attempts.  To reset the config.yml file, delete it and re–start the server or reload FAWE using the **`/fawe`** command.
 
-## Asynchronous Operation
+# Asynchronous Operation
 
 WorldEdit by itself tries to finish each edit operation completely in memory before placing any blocks.   WorldEdit also stores undo (history) blocks in memory, which increases memory requirements and with large edits, can cause the server to run out of memory and crash, or cause the edit to fail.  
 
@@ -10,17 +10,17 @@ FAWE provides most of its speed improvements by running each edit operation in a
 
 FAWE may also be configured to store Undo (History) blocks on disk, which when used with the other improvements, enables FAWE to make nearly unlimited sized edits with minimal impact.  
 
-## Limits Settings
+# Limits Settings
 
 These settings enable you to control the maximum WorldEdit block edit sizes for various groups of users.  The “default” section applies to non–admin users who do not have limit bypass enabled.  See **fawe.bypass** and **fawe.admin** permissions for more info.  
 
 You can also define limits for specific groups and enable them using a permission node.  See comments in the default config file listing below.  
 
-## Queue Settings
+# Queue Settings
 
 Settings in this section enable you to fine tune the asynchronous queue operation to affect memory use and editing speed.   
 
-### Local Queues
+## Local Queues
 
 FAWE runs each Edit command in a separate asynchronous thread from the main server thread, and queues blocks processed by the edit to a per player local queue.  
 
@@ -30,7 +30,7 @@ Local queues begin in the incomplete state when an edit starts.   When simple //
 
 When the edit has completely finished, the local queue changes to the Complete state.  
 
-### Global Queues
+## Global Queues
 
 FAWE uses a global queue to actually place blocks from all active local queue edits.  The global queue prioritizes on insertion order, so older local queues have their blocks placed first.  Blocks on the global queue are placed in the world on the main server thread.  
 
@@ -38,7 +38,7 @@ FAWE always places blocks from the Completed local queues first.  AND, the list 
 
 The global queue links to local queues for edits in progress.  (Internally this is implemented as two queues – one for the local queues that are completed, the other for local queues that are incomplete.)  
 
-### Efficiency Improvements
+## Efficiency Improvements
 
 FAWE also tries to improve efficiency by placing blocks from Incomplete queues when there are no completed queues ready.
 
@@ -70,7 +70,7 @@ The **max–wait–ms** setting also serves as a time–out for chunk load probl
 
 Increase it if chunks fail to load in time.  
 
-## Default Configuration File  
+# Default Configuration File  
 
 The default configuration file is shown below. 
 
