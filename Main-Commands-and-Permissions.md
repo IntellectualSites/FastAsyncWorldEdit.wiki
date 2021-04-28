@@ -9,9 +9,15 @@ To view this information ingame use `//help [category|command]`
  - `<arg=value>` - Default or suggested value     
  - `-a` - A command flag e.g. `//<command> -a [flag-value]`
 ## See also
- - [Masks](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Masks)
- - [Patterns](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Patterns)
- - [Transforms](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Transforms)
+ - [Biomes](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Biomes)
+ - [Brushes](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Brushes)
+ - [Geometry](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Geometric)
+ - [Nature](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Nature)
+ - [Navigation](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Navigation)
+ - [Selection](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Sel)
+ - [Masks](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Masks)
+ - [Patterns](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Patterns)
+ - [Transforms](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Transforms)
 
 ## Content
 Click on a category to go to the list of commands, or `More Info` for detailed descriptions 
