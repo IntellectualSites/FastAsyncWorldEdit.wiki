@@ -13,4 +13,73 @@ Use a comma (`,`) to randomly use a block from multiple patterns. For specific r
 #### Arguments
 Pattern arguments should be inside square brackets e.g. `#simplex[10][stone,wood]`
 
-### [`>> See here for a list of patterns...`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Main-Commands-and-Permissions#patterns)
+# pattern list
+
+#### `#offset <dx> <dy> <dz> <pattern>`
+**Desc**: Offset a pattern    
+#### `#mask <mask> <pattern-true> <pattern-false>`
+**Desc**: Apply a pattern depending on a mask    
+#### `#id <pattern>`
+**Desc**: Only change the block id    
+#### `#spread <dx> <dy> <dz> <pattern>`
+**Desc**: Randomly spread blocks    
+#### `#buffer <pattern>`
+**Desc**: Only place a block once while a pattern is in use<br />Use with a brush when you don't want to apply to the same spot twice    
+#### `#color <color>`
+**Desc**: Use the block closest to a specific color    
+#### `#clipboard `
+**Desc**: Use the blocks in your clipboard as the pattern    
+#### `#existing `
+**Desc**: Use the block that is already there    
+#### `#biome <biome>`
+**Desc**: Set the biome    
+#### `#data <pattern>`
+**Desc**: Only change the block data    
+#### `= <expression>`
+**Desc**: Expression pattern: http://wiki.sk89q.com/wiki/WorldEdit/Expression_syntax    
+#### `#relative <pattern>`
+**Desc**: Offset the pattern to where you click    
+#### `#saturate <color> [randomize=true] [max-complexity=100]`
+**Desc**: Saturate the existing block with a color    
+#### `#darken [randomize=true] [max-complexity=100]`
+**Desc**: Darken the existing block    
+#### `#anglecolor [randomize=true] [max-complexity=100]`
+**Desc**: A darker block based on the existing terrain angle    
+#### `#desaturate [percent=100] [randomize=true] [max-complexity=100]`
+**Desc**: Desaturated color of the existing block    
+#### `#averagecolor <color> [randomize=true] [max-complexity=100]`
+**Desc**: Average between the existing block and a color    
+#### `#fullcopy [schem|folder|url=#copy] [rotate=false] [flip=false]`
+**Desc**: Places your full clipboard at each block    
+#### `#buffer2d <pattern>`
+**Desc**: Only place a block once in a column while a pattern is in use    
+#### `#angledata `
+**Desc**: Block data based on the existing terrain angle    
+#### `#lighten [randomize=true] [max-complexity=100]`
+**Desc**: Lighten the existing block    
+#### `#iddatamask <bitmask=15> <pattern>`
+**Desc**: Use the pattern's id and the existing blocks data with the provided mask<br /> - Use to replace slabs or where the data values needs to be shifted instead of set    
+#### `#!x <pattern>`
+**Desc**: The pattern will not be provided the z axis info.<br />Example: #!x[#!z[#~[#l3d[pattern]]]]    
+#### `#surfacespread <distance> <pattern>`
+**Desc**: Applies to only blocks on a surface. Selects a block from provided pattern with a given ranomized offset [0, <distance>). e.g. Use `#existing` to randomly offset blocks in the world, or `#copy` to offset blocks in your clipboard    
+#### `#solidspread <dx> <dy> <dz> <pattern>`
+**Desc**: Randomly spread solid blocks    
+#### `#linear2d <pattern>`
+**Desc**: Use the x,z coordinate to pick a block from the list    
+#### `#!y <pattern>`
+**Desc**: The pattern will not be provided the y axis info    
+#### `#linear3d <pattern>`
+**Desc**: Use the x,y,z coordinate to pick a block from the list    
+#### `#linear <pattern>`
+**Desc**: Sequentially set blocks from a list of patterns    
+#### `#!z <pattern>`
+**Desc**: The pattern will not be provided the z axis info    
+#### `#simplex <scale=10> <pattern>`
+**Desc**: Use simplex noise to randomize blocks  
+#### `#perlin <scale=10> <pattern>`
+**Desc**: Use perlin noise to randomize blocks 
+#### `#rmf <scale=10> <pattern>`
+**Desc**: Use ridged multi-fractal noise to randomize blocks
+#### `#voronoi <scale=10> <pattern>`
+**Desc**: Use voronoi noise to randomize blocks
