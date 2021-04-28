@@ -10,10 +10,10 @@ Equip in to left click:
 `/br secondary <brush>`    
 
 ### Changing brush settings
- - [`/mat <pattern>`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Patterns) - Patterns decide what is placed      
- - [`/mask <mask>`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Masks) - A destination mask decides if a block should be changed    
- - [`/smask <mask>`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Masks) - A source mask changes if a block can be placed      
- - [`/targetmask <mask>`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Masks) - What blocks are targeted by the brush. The default mask is `!air`     
+ - [`/mat <pattern>`](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Patterns) - Patterns decide what is placed      
+ - [`/mask <mask>`](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Masks) - A destination mask decides if a block should be changed    
+ - [`/smask <mask>`](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Masks) - A source mask changes if a block can be placed      
+ - [`/targetmask <mask>`](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Masks) - What blocks are targeted by the brush. The default mask is `!air`     
  - [`/transform <transform>`](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Transforms) - A transform changes where the blocks are placed   
  - `/range <range>` - The distance you can use the brush at   
  - `/size <size>` - The size of the brush (e.g. radius 10 sphere)     
@@ -53,4 +53,4 @@ Video: https://www.youtube.com/watch?v=xX-MTSLoNXw
 Pic: https://i.imgur.com/J2g6Qfn.jpg    
 
 ### Brushes:
-[For a list of brushes, visit the command page.](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Commands#brush-commands-edittop)
+[For a list of brushes, visit the command page.](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Commands#brush-commands-edittop)
