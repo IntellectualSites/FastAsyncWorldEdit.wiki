@@ -20,9 +20,9 @@
 
  - PlotSquared
  - WorldGuard
-Deprecated and/or already removed:
  - Towny
- - GriefPrevention
+ - GriefPrevention    
+Deprecated and/or already removed:
  - PreciousStones
  - Factions (mcore, uuid, one)
  - Residence
