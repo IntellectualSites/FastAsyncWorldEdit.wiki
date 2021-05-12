@@ -22,7 +22,7 @@
  - WorldGuard
  - Towny
  - GriefPrevention    
-Deprecated and/or already removed:
+#### Deprecated and/or already removed:
  - PreciousStones
  - Factions (mcore, uuid, one)
  - Residence
