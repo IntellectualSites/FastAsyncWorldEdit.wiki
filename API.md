@@ -11,7 +11,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("com.intellectualsites.fawe:FAWE-Bukkit:1.16-637")
+    compileOnly("com.intellectualsites.fawe:FAWE-Bukkit:1.16-682")
 }
 ```
 
@@ -22,8 +22,8 @@ repositories {
 }
 
 dependencies {
-    compileOnly("com.intellectualsites.fawe:FAWE-Bukkit:1.16-637") { isTransitive = false }
-    compileOnly("com.intellectualsites.fawe:FAWE-Core:1.16-637")
+    compileOnly("com.intellectualsites.fawe:FAWE-Bukkit:1.16-682") { isTransitive = false }
+    compileOnly("com.intellectualsites.fawe:FAWE-Core:1.16-682")
 }
 ```
 
@@ -40,6 +40,6 @@ dependencies {
 <dependency>
   <groupId>com.intellectualsites.fawe</groupId>
   <artifactId>FAWE-Bukkit</artifactId>
-  <version>1.16-637</version>
+  <version>1.16-682</version>
 </dependency>
 ```
