@@ -14,4 +14,4 @@
 - [Patterns](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Patterns)   
 - [Sel](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Sel)   
 #### API
-- [API Usage](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/API)
+- [API Usage](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/API_Usage)
