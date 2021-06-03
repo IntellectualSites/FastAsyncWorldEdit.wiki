@@ -6,8 +6,8 @@
 ### > **`(Dev-)Builds:`**[`Jenkins`](https://ci.athion.net/job/FastAsyncWorldEdit-1.16/)
 
 ### > **`Installation:`**[`Wiki`](https://github.com/IntellectualSites/FastAsyncWorldEdit/wiki/Installation)
-### > **`Commands:`**[`Wiki`](/IntellectualSites/FastAsyncWorldEdit/wiki/Commands)
-### > **`Permissions:`**[`Wiki`](/IntellectualSites/FastAsyncWorldEdit/wiki/Permissions)
+### > **`Commands & Permissions:`**[`Wiki`](/IntellectualSites/FastAsyncWorldEdit/wiki/Commands)
+### > **`Other Permissions:`**[`Wiki`](/IntellectualSites/FastAsyncWorldEdit/wiki/Permissions)
 
 ### > **`Chat:`**[`Discord`](https://discord.gg/intellectualsites)
 ### > **`Report Issue/Feature:`**[`GitHub`](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues)
